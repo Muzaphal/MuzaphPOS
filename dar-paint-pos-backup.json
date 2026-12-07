@@ -1,0 +1,421 @@
+{
+    "exportedAt": "2026-10-16T11:47:46.339Z",
+    "storageKey": "dar-paint-pos-storage",
+    "data": {
+        "state": {
+            "products": [
+                {
+                    "id": "1",
+                    "sku": "SV-4L",
+                    "name": "Silk vinyl",
+                    "variant": "4L",
+                    "price": 120000,
+                    "costPrice": 90000,
+                    "category": "Silk Vinyl",
+                    "image": 28,
+                    "stock": 0,
+                    "lowStockThreshold": 5,
+                    "barcode": "1000000002"
+                },
+                {
+                    "id": "2",
+                    "sku": "SV-20L",
+                    "name": "Silk Vinyl",
+                    "variant": "20L",
+                    "price": 520000,
+                    "costPrice": 420000,
+                    "category": "Silk Vinyl",
+                    "image": 9,
+                    "stock": 0,
+                    "lowStockThreshold": 3,
+                    "barcode": "1000000003"
+                },
+                {
+                    "id": "3",
+                    "sku": "BE-4L",
+                    "name": "Budget Emulsion",
+                    "variant": "4L",
+                    "price": 45000,
+                    "costPrice": 32000,
+                    "category": "Budget Emulsions",
+                    "image": 10,
+                    "stock": 44,
+                    "lowStockThreshold": 10,
+                    "barcode": "2000000001"
+                },
+                {
+                    "id": "4",
+                    "sku": "BE-20L",
+                    "name": "Budget Emulsion",
+                    "variant": "20L",
+                    "price": 195000,
+                    "costPrice": 150000,
+                    "category": "Budget Emulsions",
+                    "image": 10,
+                    "stock": 14,
+                    "lowStockThreshold": 5,
+                    "barcode": "2000000002"
+                },
+                {
+                    "id": "5",
+                    "sku": "UC-4L",
+                    "name": "Undercoat",
+                    "variant": "4L",
+                    "price": 40000,
+                    "costPrice": 28000,
+                    "category": "Undercoat",
+                    "image": 11,
+                    "stock": 39,
+                    "lowStockThreshold": 8,
+                    "barcode": "3000000001"
+                },
+                {
+                    "id": "6",
+                    "sku": "UC-20L",
+                    "name": "Undercoat",
+                    "variant": "20L",
+                    "price": 180000,
+                    "costPrice": 135000,
+                    "category": "Undercoat",
+                    "image": 11,
+                    "stock": 0,
+                    "lowStockThreshold": 4,
+                    "barcode": "3000000002"
+                },
+                {
+                    "id": "7",
+                    "sku": "TX-20L",
+                    "name": "Texture Paint",
+                    "variant": "20L",
+                    "price": 220000,
+                    "costPrice": 170000,
+                    "category": "Texture Paints",
+                    "image": 12,
+                    "stock": 9,
+                    "lowStockThreshold": 3,
+                    "barcode": "4000000001"
+                },
+                {
+                    "id": "8",
+                    "sku": "MT-4L",
+                    "name": "Matt Paint",
+                    "variant": "4L",
+                    "price": 65000,
+                    "costPrice": 48000,
+                    "category": "Matt",
+                    "image": 13,
+                    "stock": 20,
+                    "lowStockThreshold": 5,
+                    "barcode": "5000000001"
+                },
+                {
+                    "id": "9",
+                    "sku": "MT-20L",
+                    "name": "Matt Paint",
+                    "variant": "20L",
+                    "price": 280000,
+                    "costPrice": 215000,
+                    "category": "Matt",
+                    "image": 13,
+                    "stock": 6,
+                    "lowStockThreshold": 2,
+                    "barcode": "5000000002"
+                },
+                {
+                    "id": "10",
+                    "sku": "PR-4L",
+                    "name": "Primer",
+                    "variant": "4L",
+                    "price": 80000,
+                    "costPrice": 60000,
+                    "category": "Primer",
+                    "image": 14,
+                    "stock": 15,
+                    "lowStockThreshold": 4,
+                    "barcode": "6000000001"
+                },
+                {
+                    "id": "11",
+                    "sku": "PR-20L",
+                    "name": "Primer",
+                    "variant": "20L",
+                    "price": 350000,
+                    "costPrice": 260000,
+                    "category": "Primer",
+                    "image": 14,
+                    "stock": 15,
+                    "lowStockThreshold": 4,
+                    "barcode": "6000000001"
+                },
+                {
+                    "id": "DP-1792055098083",
+                    "sku": "SV-04",
+                    "name": "Texture",
+                    "variant": "30L",
+                    "price": 150000,
+                    "costPrice": 70000,
+                    "category": "Texture Paints",
+                    "image": 12,
+                    "stock": 15,
+                    "lowStockThreshold": 2,
+                    "barcode": "SV-04"
+                },
+                {
+                    "id": "DP-1792055254890",
+                    "sku": "BB-089",
+                    "name": "Undercoat",
+                    "variant": "20L",
+                    "price": 55000,
+                    "costPrice": 40000,
+                    "category": "Undercoat",
+                    "image": 11,
+                    "stock": 20,
+                    "lowStockThreshold": 2,
+                    "barcode": "BB-089"
+                },
+                {
+                    "id": "DP-1792055342515",
+                    "sku": "LI-2",
+                    "name": "Undercoat",
+                    "variant": "20L",
+                    "price": 55000,
+                    "costPrice": 40000,
+                    "category": "Undercoat",
+                    "image": 11,
+                    "stock": 55,
+                    "lowStockThreshold": 5,
+                    "barcode": "LI-2"
+                },
+                {
+                    "id": "DP-1792055469213",
+                    "sku": "LK-5",
+                    "name": "Undercoat",
+                    "variant": "20L",
+                    "price": 55000,
+                    "costPrice": 40000,
+                    "category": "Undercoat",
+                    "image": 11,
+                    "stock": 20,
+                    "lowStockThreshold": 5,
+                    "barcode": "LK-5"
+                },
+                {
+                    "id": "DP-1792056089538",
+                    "name": "Undercoat",
+                    "variant": "20L",
+                    "price": 55000,
+                    "costPrice": 40000,
+                    "category": "Undercoat",
+                    "image": 11,
+                    "stock": 20,
+                    "lowStockThreshold": 5
+                },
+                {
+                    "id": "DP-1792057302551",
+                    "name": "Silk",
+                    "variant": "4L",
+                    "price": 50000,
+                    "costPrice": 90000,
+                    "category": "Silk Vinyl",
+                    "image": 28,
+                    "stock": 55,
+                    "lowStockThreshold": 5
+                },
+                {
+                    "id": "DP-1792057771691",
+                    "name": "Silk",
+                    "variant": "4L",
+                    "price": 255000,
+                    "costPrice": 150000,
+                    "category": "Silk Vinyl",
+                    "image": 28,
+                    "stock": 55,
+                    "lowStockThreshold": 5
+                },
+                {
+                    "id": "DP-1792075656312",
+                    "name": "Silk",
+                    "variant": "4L",
+                    "price": 125666,
+                    "costPrice": 70000,
+                    "category": "Silk Vinyl",
+                    "image": 28,
+                    "stock": 10,
+                    "lowStockThreshold": 5
+                },
+                {
+                    "id": "DP-1792077813357",
+                    "name": "Silk vinyl",
+                    "variant": "4L",
+                    "price": 1200000,
+                    "costPrice": 90000,
+                    "category": "Silk Vinyl",
+                    "image": 28,
+                    "stock": 10,
+                    "lowStockThreshold": 5
+                }
+            ],
+            "items": [],
+            "lastSale": {
+                "receiptNumber": "DP-1792150248678-2umy5f",
+                "createdAt": "2026-10-16T11:30:48.678Z",
+                "items": [
+                    {
+                        "productId": "DP-1792077813357",
+                        "name": "Silk vinyl (4L)",
+                        "price": 1200000,
+                        "quantity": 5,
+                        "lineTotal": 6000000,
+                        "variant": "4L"
+                    }
+                ],
+                "subtotal": 6000000,
+                "discount": 0,
+                "tax": 0,
+                "total": 6000000,
+                "paymentMethod": "mobile_money",
+                "amountReceived": 6000000,
+                "change": 0
+            },
+            "salesHistory": [
+                {
+                    "receiptNumber": "DP-1792139407331-tmlnar",
+                    "createdAt": "2026-10-16T08:30:07.331Z",
+                    "items": [
+                        {
+                            "productId": "2",
+                            "name": "Silk Vinyl (20L)",
+                            "sku": "SV-20L",
+                            "price": 520000,
+                            "quantity": 1,
+                            "lineTotal": 520000,
+                            "variant": "20L"
+                        }
+                    ],
+                    "subtotal": 520000,
+                    "discount": 0,
+                    "tax": 0,
+                    "total": 520000,
+                    "paymentMethod": "card",
+                    "amountReceived": 520000,
+                    "change": 0
+                },
+                {
+                    "receiptNumber": "DP-1792149948282-xki193",
+                    "createdAt": "2026-10-16T11:25:48.282Z",
+                    "items": [
+                        {
+                            "productId": "3",
+                            "name": "Budget Emulsion (4L)",
+                            "sku": "BE-4L",
+                            "price": 45000,
+                            "quantity": 1,
+                            "lineTotal": 45000,
+                            "variant": "4L"
+                        },
+                        {
+                            "productId": "4",
+                            "name": "Budget Emulsion (20L)",
+                            "sku": "BE-20L",
+                            "price": 195000,
+                            "quantity": 1,
+                            "lineTotal": 195000,
+                            "variant": "20L"
+                        },
+                        {
+                            "productId": "5",
+                            "name": "Undercoat (4L)",
+                            "sku": "UC-4L",
+                            "price": 40000,
+                            "quantity": 1,
+                            "lineTotal": 40000,
+                            "variant": "4L"
+                        },
+                        {
+                            "productId": "7",
+                            "name": "Texture Paint (20L)",
+                            "sku": "TX-20L",
+                            "price": 220000,
+                            "quantity": 1,
+                            "lineTotal": 220000,
+                            "variant": "20L"
+                        }
+                    ],
+                    "subtotal": 500000,
+                    "discount": 0,
+                    "tax": 0,
+                    "total": 500000,
+                    "paymentMethod": "card",
+                    "amountReceived": 500000,
+                    "change": 0
+                },
+                {
+                    "receiptNumber": "DP-1792150048426-gqjrc3",
+                    "createdAt": "2026-10-16T11:27:28.426Z",
+                    "items": [
+                        {
+                            "productId": "2",
+                            "name": "Silk Vinyl (20L)",
+                            "sku": "SV-20L",
+                            "price": 520000,
+                            "quantity": 7,
+                            "lineTotal": 3640000,
+                            "variant": "20L"
+                        }
+                    ],
+                    "subtotal": 3640000,
+                    "discount": 0,
+                    "tax": 0,
+                    "total": 3640000,
+                    "paymentMethod": "card",
+                    "amountReceived": 3640000,
+                    "change": 0
+                },
+                {
+                    "receiptNumber": "DP-1792150164086-or6xk9",
+                    "createdAt": "2026-10-16T11:29:24.086Z",
+                    "items": [
+                        {
+                            "productId": "DP-1792077813357",
+                            "name": "Silk vinyl (4L)",
+                            "price": 1200000,
+                            "quantity": 5,
+                            "lineTotal": 6000000,
+                            "variant": "4L"
+                        }
+                    ],
+                    "subtotal": 6000000,
+                    "discount": 0,
+                    "tax": 0,
+                    "total": 6000000,
+                    "paymentMethod": "mobile_money",
+                    "amountReceived": 6000000,
+                    "change": 0
+                },
+                {
+                    "receiptNumber": "DP-1792150248678-2umy5f",
+                    "createdAt": "2026-10-16T11:30:48.678Z",
+                    "items": [
+                        {
+                            "productId": "DP-1792077813357",
+                            "name": "Silk vinyl (4L)",
+                            "price": 1200000,
+                            "quantity": 5,
+                            "lineTotal": 6000000,
+                            "variant": "4L"
+                        }
+                    ],
+                    "subtotal": 6000000,
+                    "discount": 0,
+                    "tax": 0,
+                    "total": 6000000,
+                    "paymentMethod": "mobile_money",
+                    "amountReceived": 6000000,
+                    "change": 0
+                }
+            ],
+            "credits": []
+        },
+        "version": 0
+    }
+}
